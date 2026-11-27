@@ -1,0 +1,95 @@
+/* =========================
+   Home Page
+========================= */
+
+.home-page {
+    min-height: 80vh;
+}
+
+/* Hero Section */
+
+.hero-section {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+    background:
+        radial-gradient(
+            circle at 80% 50%,
+            rgba(229, 9, 20, 0.15),
+            transparent 35%
+        ),
+        linear-gradient(135deg, #101014, #1c1c28);
+}
+
+/* Hero Content */
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero-tag {
+    display: inline-block;
+    color: #ff525c;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.hero-content h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    font-weight: 800;
+    line-height: 1.15;
+    margin-bottom: 22px;
+}
+
+.hero-content h1 span {
+    display: block;
+    color: #e50914;
+}
+
+.hero-content p {
+    max-width: 550px;
+    color: #aaaab5;
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 30px;
+}
+
+/* Explore Button */
+
+.hero-btn {
+    display: inline-block;
+    padding: 14px 28px;
+    background: #e50914;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.hero-btn:hover {
+    background: #b20710;
+    transform: translateY(-3px);
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+    .hero-section {
+        padding: 40px 6%;
+        min-height: 70vh;
+    }
+
+    .hero-content h1 {
+        font-size: 38px;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+    }
+}
